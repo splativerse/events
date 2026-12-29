@@ -1,5 +1,7 @@
-# events
+# Events
 
-A plugin of [Splativerse](https://github.com/splativerse/splativerse): what happens, and when, among the things that other plugins bring along.
+Events is a planned [Splativerse](https://github.com/splativerse/splativerse) module for tracking what happens in a world and when. This repository contains design notes only.
 
-**Nothing is here yet.** It needs time as a part of the graph first.
+Consider two recordings of the same world. One skips frames and the other pauses halfway through. At the same simulation time, both should show the same sequence of events up to that point.
+
+The first design task is to define how the graph represents time, orders simultaneous events, and replays them from a known starting state.
